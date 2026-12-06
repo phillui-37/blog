@@ -20,7 +20,7 @@ BLOG_AUTHOR = "Phil Lui"  # (translatable)
 BLOG_TITLE = "Phil Lui's Blog"  # (translatable)
 # This is the main URL for your site. It will be used
 # in a prominent link. Don't forget the protocol (http/https)!
-SITE_URL = "https://kgy-production.xyz/"
+SITE_URL = "https://blog.kgy-production.xyz/"
 # This is the URL where Nikola's output will be deployed.
 # If not set, defaults to SITE_URL
 # BASE_URL = "https://kgy-production.xyz/"
